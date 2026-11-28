@@ -1,5 +1,7 @@
 @font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 700; font-display: swap;
   src: url('../fonts/montserrat-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 500; font-display: swap;
+  src: url('../fonts/montserrat-latin-500-normal.woff2') format('woff2'); }
 /* =========================================================
    HOMEPAGE (index.html only)
    Earth palette drawn from the kitenge strip, real photos,
@@ -287,3 +289,29 @@ main section.h-seed, main section.h-close { padding: 0; }
 @media (min-width: 700px) { .h-begin-head { border-radius: 14px 14px 0 0; padding-left: 22px; margin-left: -22px; } }
 .h-ticket { border-radius: 12px; box-shadow: 0 8px 20px -16px rgba(18,48,31,0.5); }
 .h-voice { border-radius: 14px; box-shadow: 0 10px 26px -18px rgba(18,48,31,0.45); }
+
+/* ===== Who each card is for, and card typography (v3) ===== */
+.h-for { position: absolute; left: 10px; bottom: 12px; z-index: 2; background: #fff; color: var(--h-forest);
+  font-family: 'Montserrat', Arial, sans-serif; font-weight: 700; font-size: 0.7rem; line-height: 1.2; letter-spacing: 0.01em;
+  padding: 6px 11px; border-radius: 999px; box-shadow: 0 4px 14px -4px rgba(0,0,0,0.45); max-width: calc(100% - 20px); }
+.h-for::before { content: ''; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--h-gold); margin-right: 6px; vertical-align: 1px; }
+.h-chip, .h-stamp { font-family: 'Montserrat', Arial, sans-serif; font-weight: 700; }
+.h-card-num { font-family: 'Montserrat', Arial, sans-serif; font-size: 0.6rem; letter-spacing: 0.12em; }
+.h-card-num::before { display: none; }
+.h-card-title { letter-spacing: -0.005em; margin-top: 2px; }
+.h-card-line { font-family: 'Montserrat', Arial, sans-serif; font-weight: 500; font-size: 0.8rem; line-height: 1.5; letter-spacing: 0; opacity: 0.92; }
+.h-more-list a { font-family: 'Montserrat', Arial, sans-serif; font-weight: 600; }
+@media (min-width: 700px) {
+  .h-for { font-size: 0.8rem; left: 14px; bottom: 16px; padding: 7px 13px; }
+  .h-card-num { font-size: 0.66rem; }
+  .h-card-line { font-size: 0.88rem; }
+}
+
+.h-for { white-space: nowrap; }
+@media (max-width: 699px) {
+  .h-for { font-size: 0.64rem; padding: 5px 9px; left: 8px; bottom: 10px; }
+  .h-for::before { width: 6px; height: 6px; margin-right: 5px; }
+  .h-card-line { font-size: 0.76rem; line-height: 1.45; }
+}
+@media (max-width: 380px) { .h-for { font-size: 0.6rem; } }
+@media (max-width: 699px) { .h-for-more { display: none; } }
