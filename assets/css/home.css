@@ -249,3 +249,8 @@ main section.h-seed, main section.h-close { padding: 0; }
 .h-voice-alt { border-top-color: var(--h-gold); }
 .h-voice:nth-child(3) { border-top-color: var(--h-plum); }
 .h-ddd li:nth-child(2) { border-color: var(--h-plum); }
+
+/* three equal outcome lines under the headline */
+.h-hero-line { color: #fff; max-width: none; }
+.h-hero-line span { display: block; }
+.h-hero-line span + span { margin-top: 2px; }
