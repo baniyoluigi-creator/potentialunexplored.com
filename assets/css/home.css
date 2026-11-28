@@ -258,3 +258,32 @@ main section.h-seed, main section.h-close { padding: 0; }
 .h-unlock { font-family: Arial, sans-serif; font-size: 0.64rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--h-gold); margin: 4px 0 10px; display: flex; align-items: center; gap: 10px; }
 .h-unlock::after { content: ''; width: 34px; height: 2px; background: var(--h-gold); }
 @media (max-width: 400px) { .h-hero-line { font-size: 0.95rem; } }
+
+/* ===== Corporate refinement of the programme cards (v2) ===== */
+.h-cards { gap: 14px; }
+.h-card { border-radius: 16px; box-shadow: 0 1px 2px rgba(18,48,31,0.08), 0 10px 24px -14px rgba(18,48,31,0.45); transition: transform .3s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease; }
+.h-card:hover, .h-card:focus-visible { transform: translateY(-5px); box-shadow: 0 2px 4px rgba(18,48,31,0.08), 0 22px 40px -18px rgba(18,48,31,0.55); }
+.h-c-paper { box-shadow: inset 0 0 0 1px #e2d6bb, 0 1px 2px rgba(18,48,31,0.06), 0 10px 24px -16px rgba(18,48,31,0.35); }
+.h-c-paper:hover { box-shadow: inset 0 0 0 1px #d6c69f, 0 22px 40px -18px rgba(18,48,31,0.45); }
+/* no kitenge on cards: clean photo edge with a fine gold hairline */
+.h-card-photo::after { height: 3px; bottom: 0; background: var(--h-gold); opacity: 0.9; }
+.h-c-forest .h-card-photo::after { background: var(--h-forest); }
+.h-card-body::before { display: none; }
+.h-card-photo img { transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+.h-card:hover .h-card-photo img { transform: scale(1.04); }
+/* a soft sheen at the top of each colour panel, for depth */
+.h-card-body { background: linear-gradient(180deg, rgba(255,255,255,0.07), rgba(255,255,255,0) 40%); }
+.h-chip { border-radius: 999px; padding: 5px 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.18); }
+.h-stamp { transform: none; border-radius: 999px; border-width: 1.5px; letter-spacing: 0.1em; backdrop-filter: blur(2px); }
+.h-card-go { background: rgba(255,255,255,0.12); border-width: 1px; }
+.h-c-forest .h-card-go, .h-c-plum .h-card-go, .h-c-paper .h-card-go { background: rgba(27,67,50,0.06); }
+/* calmer section edges, no zigzags */
+.h-hero::after, .h-close::before { display: none; }
+.h-close::after { display: none; }
+/* softer, rounder buttons for a corporate feel */
+.h-btn { border-radius: 10px; }
+.h-btn-gold, .h-btn-green { box-shadow: 0 6px 18px -8px rgba(0,0,0,0.45); }
+.h-btn-gold:hover, .h-btn-green:hover { transform: translateY(-2px); box-shadow: 0 12px 24px -10px rgba(0,0,0,0.5); }
+@media (min-width: 700px) { .h-begin-head { border-radius: 14px 14px 0 0; padding-left: 22px; margin-left: -22px; } }
+.h-ticket { border-radius: 12px; box-shadow: 0 8px 20px -16px rgba(18,48,31,0.5); }
+.h-voice { border-radius: 14px; box-shadow: 0 10px 26px -18px rgba(18,48,31,0.45); }
