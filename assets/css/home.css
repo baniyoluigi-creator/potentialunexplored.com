@@ -1,3 +1,5 @@
+@font-face { font-family: 'DM Serif Display'; font-style: italic; font-weight: 400; font-display: swap;
+  src: url('../fonts/dm-serif-display-latin-400-italic.woff2') format('woff2'); }
 /* =========================================================
    HOMEPAGE (index.html only)
    Earth palette drawn from the kitenge strip, real photos,
@@ -53,7 +55,7 @@ main section.h-seed, main section.h-close { padding: 0; }
 .h-eyebrow { font-family: Arial, sans-serif; font-size: 0.64rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--h-gold); margin-bottom: 18px; }
 .h-hero-title { font-size: clamp(2rem, 8.6vw, 4.6rem); line-height: 1.04; letter-spacing: -0.025em; font-weight: 700; margin-bottom: 18px; }
 @media (min-width: 700px) { .h-hero-title { max-width: 19ch; font-size: clamp(2.6rem, 5.6vw, 4.4rem); } }
-.h-brandline { position: relative; display: inline-block; color: var(--h-gold); font-style: italic; font-weight: 400; }
+.h-brandline { position: relative; display: inline-block; color: var(--h-gold); font-family: 'DM Serif Display', Georgia, serif; font-style: italic; font-weight: 400; font-size: 1.06em; letter-spacing: -0.01em; }
 .h-scribble { position: absolute; left: 0; bottom: -0.12em; width: 100%; height: 0.32em; color: var(--h-gold); opacity: 0.9; }
 .h-hero-line { font-size: clamp(1.02rem, 2.6vw, 1.3rem); line-height: 1.55; color: rgba(255,255,255,0.88); max-width: 34ch; margin-bottom: 24px; }
 .h-hero-actions { display: flex; flex-wrap: wrap; gap: 22px 28px; align-items: center; }
