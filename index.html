@@ -27,6 +27,8 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" as="image" href="assets/img/hero-background.jpg">
 <link rel="stylesheet" href="assets/css/styles.css">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/dm-serif-display-latin-400-italic.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/home.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -139,7 +141,7 @@
     <ul class="nav-links">
       <li class="active"><a href="index.html">Home</a></li><li class=""><a href="leadership-development.html">Leadership Training</a></li><li class=""><a href="team-building.html">Team Building</a></li><li class=""><a href="https://boystomencamp.com">Boys to Men Camp</a></li><li class=""><a href="sales-excellence.html">Sales Training</a></li><li class=""><a href="mep-masterclass.html">MEP Masterclass</a></li><li class="has-dropdown "><a href="life-readiness-programme.html" aria-haspopup="true" aria-expanded="false">More Programmes</a><div class="dropdown-panel" role="menu"><a href="life-readiness-programme.html" class="dropdown-overview" role="menuitem">Overview</a><a href="girls-rising.html" class="" role="menuitem">Girls Life Readiness Camp</a><a href="school-support.html" class="" role="menuitem">Holistic School Support</a></div></li><li class="has-dropdown "><a href="about.html" aria-haspopup="true" aria-expanded="false">About</a><div class="dropdown-panel" role="menu"><a href="about.html" class="dropdown-overview" role="menuitem">Overview</a><a href="philosophy.html" class="" role="menuitem">Our Philosophy</a><a href="our-team.html" class="" role="menuitem">Our Team</a><a href="case-studies.html" class="" role="menuitem">Case Studies</a><a href="impact.html" class="" role="menuitem">Our Impact</a></div></li><li class=""><a href="blog.html">Blog</a></li><li class="has-dropdown "><a href="books-and-courses.html" aria-haspopup="true" aria-expanded="false">Books &amp; Courses</a><div class="dropdown-panel" role="menu"><a href="books-and-courses.html" class="dropdown-overview" role="menuitem">Overview</a><a href="books.html" class="" role="menuitem">Books</a><a href="courses.html" class="" role="menuitem">Courses</a></div></li><li class="nav-cta has-dropdown"><a href="register.html" aria-haspopup="true" aria-expanded="false">Apply Here</a><div class="dropdown-panel" role="menu"><a href="register.html" class="dropdown-overview" role="menuitem">Overview: All Programmes</a><a href="https://boystomencamp.com/" class="" role="menuitem">Boys to Men: Kampala, 9th Intake</a><a href="https://boystomencamp.com/" class="" role="menuitem">Boys to Men: Arua, 10th Intake</a><a href="https://boystomencamp.com/" class="" role="menuitem">Boys to Men: Diaspora Summer Camp, 11th Intake</a><a href="register-mep-masterclass.html" class="" role="menuitem">MEP Masterclass: February 2027</a><a href="register-girls-rising.html" class="" role="menuitem">Girls Life Readiness Camp (Waiting List)</a><a href="register-institutional.html" class="" role="menuitem">Institutional Enquiry</a></div></li>
     </ul>
-    <button class="hamburger" onclick="toggleMenu()" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Open menu"><span></span> <span></span> <span></span></button>
   </div>
 </nav>
 
@@ -150,284 +152,220 @@
 
 <div class="kitenge-strip"></div>
 <main id="main">
-<section id="home">
-  <div id="home-bg-photo"></div>
-  <div class="hero-inner">
-    <div class="hero-content">
-      <p class="hero-eyebrow">Born in Africa &nbsp;|&nbsp; Built for the World</p>
-      <h1 class="hero-title">Every person holds<br><em>potential unexplored.</em></h1>
-      <p class="hero-body">We are a Ugandan-founded <a class="inline-link" href="organisational-strengthening.html">organisational strengthening</a> and <a class="inline-link" href="life-readiness-programme.html">life readiness</a> consultancy. We work with institutions, professionals, and young people across Uganda and Africa. We help them uncover the potential they carry, develop it into real capability, and put it to work. Life readiness, which is what school and upbringing often leave out, runs through everything we do.</p>
-      <div class="hero-actions">
-        <a href="upcoming-intakes.html" class="btn-primary">See Upcoming Intakes</a>
-        <a href="organisational-strengthening.html" class="btn-ghost">For Organisations</a>
-        <a href="#who-is-this-for" class="btn-ghost">Where Do I Begin?</a>
-      </div>
-      <div class="hero-stats">
-        <div class="hero-stat"><strong>10+</strong><span>Years of Experience</span></div>
-        <div class="hero-stat"><strong>50+</strong><span>Organisations Served</span></div>
-        <div class="hero-stat"><strong>30,000+</strong><span>Young People Reached</span></div>
-        <div class="hero-stat"><strong>8</strong><span>Boys to Men Camps</span></div>
-        <div class="hero-stat"><strong>19</strong><span>MEP Cohorts Graduated</span></div>
-      </div>
-      <div class="hero-ddd-strip">
-        <div class="hero-ddd-item"><span class="hero-ddd-letter">D</span><span class="hero-ddd-word">Discover</span></div>
-        <span class="hero-ddd-arrow">&#8594;</span>
-        <div class="hero-ddd-item"><span class="hero-ddd-letter">D</span><span class="hero-ddd-word">Develop</span></div>
-        <span class="hero-ddd-arrow">&#8594;</span>
-        <div class="hero-ddd-item"><span class="hero-ddd-letter">D</span><span class="hero-ddd-word">Deploy</span></div>
-      </div>
-    </div>
-    <div class="hero-visual">
-      <div class="hero-card-stack">
-        <div class="hero-card">
-          <p class="hero-card-eyebrow">For Institutions and Teams</p>
-          <p class="hero-card-title"><a class="card-main-link" href="organisational-strengthening.html">Organisational Strengthening</a></p>
-          <p class="hero-card-body"><a class="inline-link" href="leadership-development.html">Leadership development</a>, <a class="inline-link" href="team-building.html">team building</a>, and <a class="inline-link" href="sales-excellence.html">sales and customer service excellence</a> for institutions and enterprises across Uganda and Africa. We can facilitate for your group privately, or train your own people to run the programmes themselves.</p>
-        </div>
-        <div class="hero-card">
-          <p class="hero-card-eyebrow">For Families and Individuals</p>
-          <p class="hero-card-title"><a class="card-main-link" href="life-readiness-programme.html">Life Readiness Programme</a></p>
-          <p class="hero-card-body"><a class="inline-link" href="https://boystomencamp.com/">Boys to Men</a>, <a class="inline-link" href="girls-rising.html">Girls Life Readiness Camp</a>, the <a class="inline-link" href="mep-masterclass.html">MEP Masterclass</a>, and <a class="inline-link" href="school-support.html">Holistic School Support</a>. Practical preparation for life, covering purpose, character, money sense and leading yourself, for boys, girls, adults and schools.</p>
-        </div>
-      </div>
+<!-- HERO -->
+<section class="h-hero" aria-labelledby="h-hero-title">
+  <div class="h-hero-photo" aria-hidden="true"></div>
+  <div class="h-hero-inner">
+    <p class="h-eyebrow">Born in Africa &nbsp;|&nbsp; Built for the World</p>
+    <h1 class="h-hero-title" id="h-hero-title">Every person holds <span class="h-brandline">potential unexplored.<svg class="h-scribble" viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12 C 60 4, 120 3, 170 8 S 260 15, 297 6" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg></span></h1>
+    <p class="h-hero-line">We strengthen organisations and prepare people of every age for life, across Uganda and Africa.</p>
+    <div class="h-hero-actions">
+      <a href="#begin" class="h-btn h-btn-gold">Find your programme</a>
+      <a href="upcoming-intakes.html" class="h-link-light">See upcoming intakes <span aria-hidden="true">&rarr;</span></a>
     </div>
   </div>
 </section>
 
-<section class="audience" id="who-is-this-for">
-  <div class="wrap">
-    <p class="eyebrow">Where to begin</p>
-    <h2 class="section-title">Who is this for?</h2>
-    <div class="gold-rule"></div>
-    <div class="audience-grid">
-      <a class="audience-card" href="organisational-strengthening.html"><strong>I lead an organisation or team</strong><span>Leadership development, team building, and sales and customer service training for your people.</span></a>
-      <a class="audience-card" href="https://boystomencamp.com"><strong>I have a son or a boy to enrol</strong><span>Boys to Men, the residential mentorship camp for boys aged 8 to 23.</span></a>
-      <a class="audience-card" href="girls-rising.html"><strong>I have a daughter or a girl to enrol</strong><span>Girls Life Readiness Camp, life readiness for girls. Currently on a waiting list.</span></a>
-      <a class="audience-card" href="mep-masterclass.html"><strong>I want to grow myself</strong><span>The MEP Masterclass, a life readiness programme for adults, online on Sundays.</span></a>
-      <a class="audience-card" href="school-support.html"><strong>I run or work in a school</strong><span>Holistic School Support for students, teachers and parents.</span></a>
-      <a class="audience-card" href="support.html"><strong>I want to support a boy who cannot afford the fee</strong><span>Support Our Work, and help more boys attend the camp.</span></a>
+<!-- SIX PROGRAMME CARDS -->
+<section class="h-begin" id="begin" aria-labelledby="h-begin-title">
+  <div class="h-wrap">
+    <div class="h-begin-head">
+      <h2 class="h-begin-title" id="h-begin-title">Where would you like to begin?</h2>
+      <p class="h-begin-sub">Tap a card to explore.</p>
+    </div>
+    <div class="h-cards">
+      <a class="h-card h-c-terra" href="team-building.html">
+        <span class="h-card-photo"><img src="assets/img/home/team-building.jpg" alt="Staff raising their hands during a team building activity" width="560" height="380" decoding="async"></span>
+        <span class="h-card-body">
+          <span class="h-card-num">For Organisations</span>
+          <span class="h-card-title">Team Building</span>
+          <span class="h-card-line">Make your team more cohesive and productive</span>
+          <span class="h-card-go" aria-hidden="true">&rarr;</span>
+        </span>
+      </a>
+      <a class="h-card h-c-forest" href="leadership-development.html">
+        <span class="h-card-photo"><img src="assets/img/home/leadership-facilitation.jpg" alt="Managers working together in a leadership training session" width="560" height="380" decoding="async"></span>
+        <span class="h-card-body">
+          <span class="h-card-num">For Organisations</span>
+          <span class="h-card-title">Leadership Training</span>
+          <span class="h-card-line">Building leaders that teams want to follow</span>
+          <span class="h-card-go" aria-hidden="true">&rarr;</span>
+        </span>
+      </a>
+      <a class="h-card h-c-indigo" href="https://boystomencamp.com/">
+        <span class="h-card-photo"><img src="assets/img/home/boys-to-men-outdoor.jpg" alt="Boys raising their hands in an outdoor session at the camp" width="560" height="380" loading="lazy" decoding="async"><span class="h-chip">Next intake 13 to 19 Dec</span></span>
+        <span class="h-card-body">
+          <span class="h-card-num">Life Readiness &middot; Boys</span>
+          <span class="h-card-title">Boys to Men Mentorship Camp</span>
+          <span class="h-card-line">Guiding boys into responsible manhood</span>
+          <span class="h-card-go" aria-hidden="true">&rarr;</span>
+        </span>
+      </a>
+      <a class="h-card h-c-plum h-card-soon" href="register-girls-rising.html">
+        <span class="h-card-photo"><img src="assets/img/home/girls-rising-participants.jpg" alt="Girls taking notes during a life readiness session" width="560" height="380" loading="lazy" decoding="async"><span class="h-stamp">Coming soon</span></span>
+        <span class="h-card-body">
+          <span class="h-card-num">Life Readiness &middot; Girls</span>
+          <span class="h-card-title">Girls' Life Readiness Camp</span>
+          <span class="h-card-line">Join the waitlist and be the first to know</span>
+          <span class="h-card-go" aria-hidden="true">&rarr;</span>
+        </span>
+      </a>
+      <a class="h-card h-c-ochre" href="mep-masterclass.html">
+        <span class="h-card-photo"><img src="assets/img/home/mep-outdoor-session.jpg" alt="Adults seated in a circle for an outdoor MEP Masterclass session" width="560" height="380" loading="lazy" decoding="async"><span class="h-chip">Starts 7 Feb, online</span></span>
+        <span class="h-card-body">
+          <span class="h-card-num">Life Readiness &middot; Adults</span>
+          <span class="h-card-title">MEP Masterclass</span>
+          <span class="h-card-line">Grow in your career and build a life beyond the payslip</span>
+          <span class="h-card-go" aria-hidden="true">&rarr;</span>
+        </span>
+      </a>
+      <details class="h-card h-c-paper h-card-more">
+        <summary>
+          <span class="h-card-photo"><img src="assets/img/home/school-support-outdoor.jpg" alt="A facilitator speaking to students under a tent" width="560" height="380" loading="lazy" decoding="async"></span>
+          <span class="h-card-body">
+            <span class="h-card-num">More from us</span>
+            <span class="h-card-title">Other Programmes</span>
+            <span class="h-card-line">Sales training, school support and more</span>
+            <span class="h-card-go" aria-hidden="true">+</span>
+          </span>
+        </summary>
+        <span class="h-more-list">
+          <a href="sales-excellence.html">Sales and Customer Service Training</a>
+          <a href="school-support.html">Holistic School Support</a>
+          <a href="books-and-courses.html">Books and Courses</a>
+          <a href="support.html">Sponsor a boy at the camp</a>
+        </span>
+      </details>
     </div>
   </div>
 </section>
-<!-- TWO DIVISIONS -->
-<section class="photo-strip" aria-label="Moments from our programmes"><div class="wrap">
-  <div class="photo-grid">
-    <figure><img src="assets/img/boys-to-men-outdoor.jpg" alt="Boys in a mentoring session outdoors at the camp" width="1100" height="825" loading="lazy" decoding="async"><figcaption>At the camp</figcaption></figure>
-    <figure><img src="assets/img/leadership-facilitation.jpg" alt="Managers in a leadership development session" width="1080" height="720" loading="lazy" decoding="async"><figcaption>Leadership training</figcaption></figure>
-    <figure><img src="assets/img/team-building.jpg" alt="A team taking part in a team building event" width="1080" height="720" loading="lazy" decoding="async"><figcaption>Team building</figcaption></figure>
-    <figure><img src="assets/img/mep-outdoor-session.jpg" alt="Adults in an outdoor MEP Masterclass session" width="1100" height="825" loading="lazy" decoding="async"><figcaption>MEP Masterclass</figcaption></figure>
+
+<!-- PROOF STRIP -->
+<section class="h-proof" aria-label="Our work in numbers">
+  <div class="h-wrap">
+    <ul class="h-proof-list">
+      <li><strong>10+</strong><span>years of experience</span></li>
+      <li><strong>50+</strong><span>organisations served</span></li>
+      <li><strong>30,000+</strong><span>young people reached</span></li>
+      <li><strong>8</strong><span>Boys to Men camps</span></li>
+      <li><strong>19</strong><span>MEP cohorts graduated</span></li>
+    </ul>
   </div>
-</div></section>
+</section>
+
 <!-- UPCOMING INTAKES -->
-<section id="upcoming-intakes" style="background:var(--cream, #FAF7F0);">
-  <div class="wrap">
-    <div class="section-header">
-      <span class="eyebrow">Apply Now</span>
-      <h2 class="section-title">Upcoming Intakes</h2>
-      <div class="gold-rule"></div>
-      <p style="font-family:Arial,sans-serif;font-size:0.98rem;color:var(--mid);max-width:640px;">Places are limited in every cohort. Choose the programme that fits you or your family, and apply in a few minutes. A booking fee of UGX 50,000 (USD 50 for the Summer Camp) secures a boy's place at the camp and counts towards the total fee.</p>
+<section class="h-intakes" id="upcoming-intakes" aria-labelledby="h-intakes-title">
+  <div class="h-wrap h-intakes-grid">
+    <div class="h-intakes-intro">
+      <p class="h-kicker">Apply now</p>
+      <h2 class="h-title" id="h-intakes-title">Upcoming intakes</h2>
+      <p class="h-text">Places are limited in every cohort. A booking fee of UGX 50,000 (USD 50 for the Summer Camp) secures a boy's place at the camp and counts towards the total fee.</p>
+      <a href="upcoming-intakes.html" class="h-link-dark">See all upcoming intakes <span aria-hidden="true">&rarr;</span></a>
     </div>
-    <div class="subpage-grid" style="margin-top:0;">
-      <a href="https://boystomencamp.com/" class="subpage-card" style="text-decoration:none;">
-        <div class="subpage-card-body">
-          <p class="eyebrow" style="margin-bottom:6px;">13-19 December 2026</p>
-          <p class="subpage-card-title">Boys to Men: Kampala</p>
-          <p class="subpage-card-text">9th Intake. St. Elizabeth SSS Nkoowe, Kampala. Residential mentorship camp for boys aged 8 to 23. UGX 500,000 / USD 150.</p>
-          <span class="subpage-card-link">Apply &rsaquo;</span>
-        </div>
-      </a>
-      <a href="https://boystomencamp.com/" class="subpage-card" style="text-decoration:none;">
-        <div class="subpage-card-body">
-          <p class="eyebrow" style="margin-bottom:6px;">10-16 January 2027</p>
-          <p class="subpage-card-title">Boys to Men: Arua</p>
-          <p class="subpage-card-text">10th Intake. St Joseph's College Ombaci, Arua. Residential mentorship camp for boys aged 8 to 23. UGX 400,000 / USD 120.</p>
-          <span class="subpage-card-link">Apply &rsaquo;</span>
-        </div>
-      </a>
-      <a href="register-mep-masterclass.html" class="subpage-card" style="text-decoration:none;">
-        <div class="subpage-card-body">
-          <p class="eyebrow" style="margin-bottom:6px;">Starts 7 February 2027</p>
-          <p class="subpage-card-title">MEP Masterclass</p>
-          <p class="subpage-card-text">For adults. Online via Zoom, 8 Sundays, 3:00 pm to 7:00 pm EAT. UGX 500,000 / USD 150.</p>
-          <span class="subpage-card-link">Apply &rsaquo;</span>
-        </div>
-      </a>
-      <a href="https://boystomencamp.com/" class="subpage-card" style="text-decoration:none;">
-        <div class="subpage-card-body">
-          <p class="eyebrow" style="margin-bottom:6px;">7-16 July 2027</p>
-          <p class="subpage-card-title">Boys to Men: Diaspora Summer Camp</p>
-          <p class="subpage-card-text">11th Intake. Kampala. For boys aged 8 to 23 in the diaspora and in Uganda. USD 300.</p>
-          <span class="subpage-card-link">Apply &rsaquo;</span>
-        </div>
-      </a>
-    </div>
-    <p style="margin-top:30px;font-family:Arial,sans-serif;font-size:0.9rem;color:var(--mid);">Looking for something for your organisation? <a href="register-institutional.html" style="color:var(--gold);font-weight:700;">Make an institutional enquiry &rsaquo;</a> &nbsp;|&nbsp; <a href="upcoming-intakes.html" style="color:var(--gold);font-weight:700;">See all upcoming intakes &rsaquo;</a></p>
-  </div>
-</section>
-
-
-<section id="philosophy">
-  <div class="philosophy-inner">
-    <div>
-      <p class="philosophy-eyebrow">Our Philosophy</p>
-      <h2 class="philosophy-title">Every person and every organisation is like a viable seed left in a cup.</h2>
-      <div class="gold-rule" style="background: var(--gold);"></div>
-      <p class="philosophy-body">A seed in a cup holds a whole tree, but it will never become one until someone plants it, waters it and gives it room. In the same way, within every person and organisation lies unexplored potential that has never been fully discovered. Undiscovered potential cannot be developed. Undeveloped potential cannot be deployed. As a result, people and organisations often achieve far less than they are truly capable of.</p>
-      <p class="philosophy-body">Potential Unexplored exists to help each individual and institution discover that potential, develop it, and deploy it, and to speed up that journey. Most of what determines how far a person goes in life is never taught in a classroom. We help people discover those lessons earlier, understand them more deeply, and put them to work more intentionally.</p>
-      <p class="philosophy-body">We believe every person carries more potential than their current results reveal and every organisation carries more capacity than its current performance reflects. Our work is to help you uncover it, develop it, and deploy it for meaningful impact.</p>
-      <p class="philosophy-body" style="font-weight:600; color: var(--white);">What makes this different from a generic training provider is simple: we do not arrive with a fixed curriculum and ask you to fit it. We start with what is already true about your team or your life, and build from there. The same proprietary framework runs through a corporate boardroom in Kampala and a residential camp in Arua, because the underlying work, discovering what is already present, is the same work either way.</p>
-    </div>
-    <div>
-      <p style="font-family: Arial, sans-serif; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px;">Three Steps. One Mission.</p>
-      <div class="ddd-cards">
-        <div class="ddd-card featured">
-          <p class="ddd-letter">D</p>
-          <p class="ddd-word">Discover</p>
-          <p class="ddd-desc">Surface what is already present: the character, gifts, and capacity that have always been there, waiting for the right conditions to emerge.</p>
-        </div>
-        <div class="ddd-card">
-          <p class="ddd-letter">D</p>
-          <p class="ddd-word">Develop</p>
-          <p class="ddd-desc">Strengthen and refine through structured challenge, skilled facilitation, and sustained engagement with the real work of growth.</p>
-        </div>
-        <div class="ddd-card">
-          <p class="ddd-letter">D</p>
-          <p class="ddd-word">Deploy</p>
-          <p class="ddd-desc">Release into meaningful impact in careers, families, communities, and across Uganda and Africa.</p>
-        </div>
-      </div>
-    </div>
+    <ol class="h-tickets">
+      <li><a class="h-ticket" href="https://boystomencamp.com/">
+        <span class="h-ticket-date"><b>13</b><i>Dec</i></span>
+        <span class="h-ticket-info"><span class="h-ticket-name">Boys to Men, Kampala</span><span class="h-ticket-meta">13 to 19 December 2026. St. Elizabeth SSS Nkoowe. Boys aged 8 to 23. UGX 500,000 / USD 150.</span></span>
+        <span class="h-ticket-cta">Apply</span>
+      </a></li>
+      <li><a class="h-ticket" href="https://boystomencamp.com/">
+        <span class="h-ticket-date"><b>10</b><i>Jan</i></span>
+        <span class="h-ticket-info"><span class="h-ticket-name">Boys to Men, Arua</span><span class="h-ticket-meta">10 to 16 January 2027. St Joseph's College Ombaci. Boys aged 8 to 23. UGX 400,000 / USD 120.</span></span>
+        <span class="h-ticket-cta">Apply</span>
+      </a></li>
+      <li><a class="h-ticket" href="register-mep-masterclass.html">
+        <span class="h-ticket-date"><b>7</b><i>Feb</i></span>
+        <span class="h-ticket-info"><span class="h-ticket-name">MEP Masterclass</span><span class="h-ticket-meta">For adults. Online via Zoom, 8 Sundays, 3:00 pm to 7:00 pm EAT. UGX 500,000 / USD 150.</span></span>
+        <span class="h-ticket-cta">Apply</span>
+      </a></li>
+    </ol>
   </div>
 </section>
 
 <!-- CLIENTS -->
-<section id="clients">
-  <div class="wrap">
-    <p class="clients-label">Organisations and communities we have served</p>
-    <div class="clients-grid">
-      <span class="client-tag">UNHCR</span>
-      <span class="client-tag">Opportunity International, across about ten countries</span>
-      <span class="client-tag">Bank of Uganda</span>
-      <span class="client-tag">Centenary Bank</span>
-      <span class="client-tag">KCB Bank Uganda</span>
-      <span class="client-tag">CORDAID</span>
-      <span class="client-tag">War Child Canada</span>
-      <span class="client-tag">DKA Austria</span>
-      <span class="client-tag">Red Cross Austria and Uganda</span>
-      <span class="client-tag">African Women Rising</span>
-      <span class="client-tag">Uganda Christian University</span>
-      <span class="client-tag">Gulu University</span>
-      <span class="client-tag">Muni University</span>
-      <span class="client-tag">Mastercard Foundation Scholars</span>
-      <span class="client-tag">FAWE Uganda</span>
-      <span class="client-tag">horizont3000</span>
-      <span class="client-tag">Palm Corps West Nile</span>
-      <span class="client-tag">Caritas Masaka</span>
-      <span class="client-tag">Search for Common Ground</span>
-      <span class="client-tag">Danish Refugee Council</span>
-      <span class="client-tag">NASHO Computers</span>
-      <span class="client-tag">Omia Agribusiness</span>
-      <span class="client-tag">NUGSOFT Technologies</span>
-      <span class="client-tag">YOPSA</span>
-      <span class="client-tag">Tuag Microfinance</span>
-      <span class="client-tag">Missenyi District Local Government, Tanzania</span>
-    </div>
+<section class="h-clients" aria-labelledby="h-clients-title">
+  <div class="h-wrap">
+    <p class="h-kicker h-kicker-light" id="h-clients-title">Organisations and communities we have served</p>
+    <p class="h-client-wall">
+      <span>UNHCR</span> <span>Bank of Uganda</span> <span>Opportunity International</span> <span>Centenary Bank</span> <span>KCB Bank Uganda</span> <span>Mastercard Foundation Scholars</span> <span>CORDAID</span> <span>War Child Canada</span> <span>DKA Austria</span> <span>Red Cross Austria and Uganda</span> <span>African Women Rising</span> <span>Gulu University</span> <span>Uganda Christian University</span> <span>Muni University</span> <span>FAWE Uganda</span> <span>horizont3000</span> <span>Search for Common Ground</span> <span>Danish Refugee Council</span> <span>Caritas Masaka</span> <span>Palm Corps West Nile</span> <span>NASHO Computers</span> <span>NUGSOFT Technologies</span> <span>Omia Agribusiness</span> <span>YOPSA</span> <span>Tuag Microfinance</span> <span>Missenyi District Local Government, Tanzania</span>
+    </p>
   </div>
 </section>
 
 <!-- TESTIMONIALS -->
-<section id="testimonials">
-  <div class="wrap">
-    <div class="section-header">
-      <span class="eyebrow">What People Say</span>
-      <h2 class="section-title">Voices from the Field</h2>
-      <div class="gold-rule"></div>
+<section class="h-voices" aria-labelledby="h-voices-title">
+  <div class="h-wrap">
+    <div class="h-voices-head">
+      <div>
+        <p class="h-kicker">What people say</p>
+        <h2 class="h-title" id="h-voices-title">Voices from the field</h2>
+      </div>
+      <a href="impact.html" class="h-link-dark">Read more stories <span aria-hidden="true">&rarr;</span></a>
     </div>
-    <div class="testi-grid">
-      <div class="testi-card">
-        <div class="testi-quote">
-          <p>Banio and his team have facilitated several team building events, sales training, and customer relationship management sessions for us.</p>
-          <p>What my team has appreciated most is how the training helped them understand human behaviour and psychology, why people make the decisions they make. Once they understood that, they did not just learn techniques to close a sale. They became salespeople who understand people, and that has helped them grow in influence with our customers.</p>
-        </div>
-        <p class="testi-name">Matsiko Vincent</p>
-        <p class="testi-role">CEO, NUGSOFT Technologies</p>
-      </div>
-      <div class="testi-card">
-        <div class="testi-quote">
-          <p>I registered my two nephews for the camp at St Joseph's College Ombaci, Arua, because I wanted them to have something I did not have growing up.</p>
-          <p>When they came home, I noticed real changes, more personal responsibility, more respect toward elders, a clearer sense of their own goals, and a new willingness to work hard for what they want. I wish many more parents knew about the Boys to Men Mentorship Programme.</p>
-        </div>
-        <p class="testi-name">Opio Pascal</p>
-        <p class="testi-role">Guardian, Boys to Men Camp</p>
-      </div>
-      <div class="testi-card">
-        <div class="testi-quote">
+    <div class="h-voices-track">
+      <figure class="h-voice">
+        <blockquote>
           <p>Our team went through a Team Building event with Banio in 2022, at ERI Park Beach Hotel in Arua. Banio had been referred to us by another branch that had benefited from his exceptional team building session, and once our team experienced it for ourselves, we understood why.</p>
-          <p>We left with a simple, clear picture of how we work best as a group, and we have seen real improvement in how we communicate and work together since then. We still talk about some of those lessons in our meetings today. I am glad that the quality of the work has seen his team referred to do the same for other branches.</p>
-        </div>
-        <p class="testi-name">Laker Winfred</p>
-        <p class="testi-role">Branch Manager, Centenary Bank Paidha</p>
-      </div>
-      <div class="testi-card">
-        <div class="testi-quote">
-          <p>We brought together a multicultural team for one day at Silver Springs Hotel in Bugolobi. I already knew how competent Banio and his team were, and they did not disappoint.</p>
-          <p>From the very start, right through the day, people were connecting and learning together, about trust, about accountability, about leadership. It was remarkable how much was achieved in just one day. We later asked Banio to design a longer programme, and we are still in it.</p>
-        </div>
-        <p class="testi-name">Thomas Malunda</p>
-        <p class="testi-role">Opportunity International</p>
-      </div>
-      <div class="testi-card">
-        <div class="testi-quote">
-          <p>We organised a 3-day leadership training and team building session for our senior managers in November 2025, at the beautiful Araa Fishing Lodge in Adjumani. What I appreciated most was how full of games and activity it was, real learning blended with real fun. Most trainings we have attended before involved a lot of sitting and a lot of PowerPoint.</p>
-          <p>This was different, and our managers stayed engaged the whole time. Banio and his team even came back in March 2026 to run a one-day follow-up session for the same senior managers, free of charge. It went so well that we also invited them to run the same programme for two other sets of our mid-level managers at Lok Neno, Lamwo.</p>
-        </div>
-        <p class="testi-name">Harriet Oroma</p>
-        <p class="testi-role">HR, African Women Rising</p>
-      </div>
-      <div class="testi-card">
-        <div class="testi-quote">
-          <p>My observation of Nobert comes from two periods. The first was during my time at horizont3000, when I supervised him directly. The second has been more recent, the times I have invited him as a consultant, especially for team building events and ERI Approach trainings.</p>
-          <p>Across both, the same thing has stood out. He creates a room where people feel safe enough to be honest, which is where real change begins.</p>
-        </div>
-        <p class="testi-name">Solomon Mbubi</p>
-        <p class="testi-role">Regional Director, horizont3000 East Africa</p>
-      </div>
-      <div class="testi-card">
-        <div class="testi-quote">
+          <p>We left with a simple, clear picture of how we work best as a group, and we have seen real improvement in how we communicate and work together since then.</p>
+        </blockquote>
+        <figcaption><b>Laker Winfred</b><span>Branch Manager, Centenary Bank Paidha</span></figcaption>
+      </figure>
+      <figure class="h-voice h-voice-alt">
+        <blockquote>
+          <p>I registered my two nephews for the camp at St Joseph's College Ombaci, Arua, because I wanted them to have something I did not have growing up.</p>
+          <p>When they came home, I noticed real changes, more personal responsibility, more respect toward elders, a clearer sense of their own goals, and a new willingness to work hard for what they want.</p>
+        </blockquote>
+        <figcaption><b>Opio Pascal</b><span>Guardian, Boys to Men Camp</span></figcaption>
+      </figure>
+      <figure class="h-voice">
+        <blockquote>
           <p>I joined the MEP Masterclass in 2023 at St Monica, Gulu, with no business plans. I was simply waiting for a formal job to come along. The programme changed how I saw myself and gave me real skills in entrepreneurship that I did not have before.</p>
           <p>I started selling shoes by the roadside, moved to selling clothes door to door, then opened a small boutique. Today I also run a mobile money business alongside it. I am still growing, but I know exactly where I am going.</p>
-        </div>
-        <p class="testi-name">Nancy Aromo</p>
-        <p class="testi-role">MEP Masterclass Graduate, Gulu City</p>
-      </div>
-      <div class="testi-card">
-        <div class="testi-quote">
-          <p>The ERI Approach training, held at Christus Centre in Arua, changed how our team runs community sessions. We learned to facilitate in a way that draws people in rather than lecturing at them.</p>
-          <p>Communities we work with are now more active in their own trainings, and we are seeing real movement in household incomes and food security as a result.</p>
-        </div>
-        <p class="testi-name">Nelson Iguma</p>
-        <p class="testi-role">Palm Corps</p>
-      </div>
-      <div class="testi-card">
-        <div class="testi-quote">
-          <p>A few of our staff first encountered Banio at a team building event organised by CORDAID South Sudan, one of our partners. They came back inspired and wished he could be invited to support our entire team. That is how we first met him in 2023, and the demand from our team for more of his work has not stopped since.</p>
-          <p>Over time he has run sessions for us at the Youth Centre in Juba, on leadership, on trust, and on self-leadership, the kind of leadership that starts with how you manage yourself before you manage anyone else. What changed in our team was not just how we worked together, but how safe people felt to speak honestly without fear of being judged. Years later, people still share lessons from those sessions in our day to day conversations.</p>
-        </div>
-        <p class="testi-name">Mary Tarakpe</p>
-        <p class="testi-role">HR, Search for Common Ground, South Sudan</p>
-      </div>
+        </blockquote>
+        <figcaption><b>Nancy Aromo</b><span>MEP Masterclass Graduate, Gulu City</span></figcaption>
+      </figure>
     </div>
   </div>
 </section>
-<section id="closing-cta" style="background:var(--green, #1F3D2B);padding:64px 0;">
-  <div class="wrap" style="text-align:center;max-width:760px;">
-    <h2 class="section-title" style="color:#fff;">Ready to begin?</h2>
-    <p style="font-family:Arial,sans-serif;font-size:1rem;line-height:1.7;color:#fff;margin:14px auto 28px;">Tell us about your organisation and we will reply to talk it through. Or apply for a camp or the MEP Masterclass in a few minutes.</p>
-    <div class="hero-actions" style="justify-content:center;">
-      <a href="register-institutional.html" class="btn-primary">Make an Institutional Enquiry</a>
-      <a href="upcoming-intakes.html" class="btn-ghost">See Upcoming Intakes</a>
-      <a href="contact.html" class="btn-ghost">Contact Us</a>
+
+<!-- PHILOSOPHY -->
+<section class="h-seed" aria-labelledby="h-seed-title">
+  <div class="h-wrap h-seed-grid">
+    <div class="h-seed-art" aria-hidden="true">
+      <svg viewBox="0 0 220 240" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M110 128 C 108 104, 112 84, 110 58"/>
+        <path d="M110 92 C 92 88, 78 74, 74 56 C 92 58, 106 70, 110 92"/>
+        <path d="M110 74 C 126 70, 140 56, 144 38 C 126 40, 113 52, 110 74"/>
+        <path d="M58 128 L 70 214 C 71 222, 76 226, 84 226 L 136 226 C 144 226, 149 222, 150 214 L 162 128"/>
+        <path d="M50 128 L 170 128"/>
+        <ellipse cx="110" cy="176" rx="12" ry="16" stroke-width="2"/>
+        <path d="M104 166 C 108 172, 112 172, 116 166" stroke-width="1.6"/>
+      </svg>
     </div>
+    <div>
+      <p class="h-kicker">Our philosophy</p>
+      <h2 class="h-title" id="h-seed-title">Every person and every organisation is like a viable seed left in a cup.</h2>
+      <p class="h-text">A seed in a cup holds a whole tree, but it will never become one until someone plants it, waters it and gives it room. We do not arrive with a fixed curriculum and ask you to fit it. We start with what is already true about your team or your life, and build from there.</p>
+      <ol class="h-ddd">
+        <li><b>Discover</b><span>what is already present</span></li>
+        <li><b>Develop</b><span>it into real capability</span></li>
+        <li><b>Deploy</b><span>it for meaningful impact</span></li>
+      </ol>
+      <a href="philosophy.html" class="h-link-dark">Read our philosophy <span aria-hidden="true">&rarr;</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING CTA -->
+<section class="h-close" aria-labelledby="h-close-title">
+  <div class="h-wrap h-close-inner">
+    <h2 class="h-close-title" id="h-close-title">Ready to begin?</h2>
+    <p class="h-close-text">Tell us about your organisation and we will reply to talk it through. Or simply send us a message on WhatsApp.</p>
+    <div class="h-close-actions">
+      <a href="register-institutional.html" class="h-btn h-btn-green">Request a proposal</a>
+      <a href="https://wa.me/256775495431?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20your%20programmes" target="_blank" rel="noopener" class="h-btn h-btn-ink">Chat on WhatsApp</a>
+    </div>
+    <p class="h-close-note">Would you like to help a boy attend the camp? <a href="support.html">Support our work</a></p>
   </div>
 </section>
 
