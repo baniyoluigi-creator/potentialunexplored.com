@@ -44,8 +44,8 @@ main section.h-seed, main section.h-close { padding: 0; }
 
 /* ---------- hero ---------- */
 .h-hero { position: relative; background: var(--h-forest-dk); color: #fff; overflow: hidden; padding: 100px 0 56px !important; }
-.h-hero-photo { position: absolute; inset: 0; background: url('../img/hero-background.jpg') center 62% / cover no-repeat; filter: grayscale(1) contrast(1.1) brightness(1.15); opacity: 1; }
-.h-hero::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(100deg, #1B4332 0%, rgba(27,67,50,0.92) 45%, rgba(46,96,70,0.7) 100%); mix-blend-mode: multiply; }
+.h-hero-photo { position: absolute; inset: 0; background: url('../img/hero-background.jpg') center 62% / cover no-repeat; filter: saturate(1.05) contrast(1.05); opacity: 1; }
+.h-hero::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(100deg, rgba(20,52,38,0.9) 0%, rgba(20,52,38,0.72) 40%, rgba(20,52,38,0.25) 100%); }
 .h-hero::after { content: ''; position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; height: 14px;
   background-image:
     linear-gradient(135deg, var(--h-cream) 25%, transparent 25%),
