@@ -287,3 +287,6 @@ main section.h-seed, main section.h-close { padding: 0; }
 @media (min-width: 700px) { .h-begin-head { border-radius: 14px 14px 0 0; padding-left: 22px; margin-left: -22px; } }
 .h-ticket { border-radius: 12px; box-shadow: 0 8px 20px -16px rgba(18,48,31,0.5); }
 .h-voice { border-radius: 14px; box-shadow: 0 10px 26px -18px rgba(18,48,31,0.45); }
+
+/* Allow the longer "Organisational Development" tag to wrap on narrow cards */
+.h-card-num { white-space: normal; line-height: 1.35; }
