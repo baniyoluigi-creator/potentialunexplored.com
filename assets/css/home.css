@@ -290,3 +290,7 @@ main section.h-seed, main section.h-close { padding: 0; }
 
 /* Allow the longer "Organisational Development" tag to wrap on narrow cards */
 .h-card-num { white-space: normal; line-height: 1.35; }
+
+/* Services label above the programme cards heading */
+.h-begin-head { flex-direction: column; align-items: flex-start; }
+.h-begin-eyebrow { font-family: Arial, sans-serif; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #9a6f1c; margin: 0; }
