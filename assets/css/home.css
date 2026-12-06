@@ -250,10 +250,8 @@ main section.h-seed, main section.h-close { padding: 0; }
 .h-voice:nth-child(3) { border-top-color: var(--h-plum); }
 .h-ddd li:nth-child(2) { border-color: var(--h-plum); }
 
-/* three equal outcome lines under the headline */
-.h-hero-line { color: #fff; max-width: none; }
-.h-hero-line span { display: block; }
-.h-hero-line span + span { margin-top: 2px; }
+/* one flowing outcome sentence under the headline */
+.h-hero-line { color: #fff; max-width: 44ch; }
 
 .h-unlock { font-family: Arial, sans-serif; font-size: 0.64rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--h-gold); margin: 4px 0 10px; display: flex; align-items: center; gap: 10px; }
 .h-unlock::after { content: ''; width: 34px; height: 2px; background: var(--h-gold); }
