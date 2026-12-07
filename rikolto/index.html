@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Workshop Evaluation | Rikolto Uganda | Potential Unexplored</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="Private evaluation form for the Rikolto Uganda team workshop.">
+<meta name="theme-color" content="#123425">
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<style>
+:root{
+  --g9:#0E2A1E; --g8:#123425; --g7:#1B4332; --g6:#2D6A4F; --g2:#E3EFE8; --g1:#F1F7F3;
+  --gold:#C9962A; --gold2:#E2B655; --goldlt:#F7ECD3;
+  --ink:#16201B; --muted:#5B6B62; --line:#E2E7E3; --paper:#FFFFFF; --bg:#F6F4EE;
+  --r:18px; --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; --serif:Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.6;min-height:100vh}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+textarea,input{font:inherit;color:inherit}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;color:#fff;padding:28px 20px 120px;
+  background:radial-gradient(1200px 500px at 85% -10%,rgba(226,182,85,.22),transparent 60%),
+             radial-gradient(900px 500px at -10% 110%,rgba(45,106,79,.65),transparent 60%),
+             linear-gradient(160deg,var(--g9),var(--g7) 70%,var(--g6));}
+.hero:before{content:"";position:absolute;inset:0;opacity:.07;
+  background-image:repeating-linear-gradient(45deg,#fff 0 2px,transparent 2px 22px),repeating-linear-gradient(-45deg,#fff 0 2px,transparent 2px 22px);}
+.hero-in{position:relative;max-width:760px;margin:0 auto}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{background:#fff;border-radius:14px;padding:8px 12px;box-shadow:0 8px 24px rgba(0,0,0,.18);display:inline-flex}
+.logo img{height:46px;width:auto;display:block}
+.private{display:inline-flex;align-items:center;gap:7px;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:var(--gold2)}
+.private svg{width:13px;height:13px}
+.for{margin-top:46px;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2)}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(2rem,6.4vw,3.1rem);line-height:1.12;margin:12px 0 14px;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--gold2)}
+.hero p.lead{font-size:1.03rem;color:rgba(255,255,255,.86);max-width:560px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.facts span{font-size:.8rem;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:rgba(255,255,255,.9)}
+.stripe{height:6px;background:linear-gradient(90deg,var(--g7) 0 33%,var(--gold) 33% 66%,var(--g7) 66%)}
+
+/* ---------- card ---------- */
+.wrap{max-width:760px;margin:-92px auto 0;padding:0 14px 60px;position:relative}
+.card{background:var(--paper);border-radius:24px;box-shadow:0 30px 60px -30px rgba(14,42,30,.45),0 2px 8px rgba(14,42,30,.06);overflow:hidden}
+.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);
+  padding:16px 22px 12px;border-bottom:1px solid var(--line)}
+.bar{height:6px;border-radius:99px;background:var(--g2);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--g6),var(--gold));transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.meta{display:flex;justify-content:space-between;align-items:center;margin-top:9px;font-size:.78rem;color:var(--muted)}
+.meta b{color:var(--g7)}
+.body{padding:26px 22px 8px}
+.kicker{font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+h2{font-family:var(--serif);font-size:clamp(1.45rem,4.6vw,1.9rem);line-height:1.2;color:var(--g8);margin:6px 0 8px}
+.sub{color:var(--muted);font-size:.97rem;margin-bottom:18px}
+.step{animation:in .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+.note{border-radius:var(--r);padding:16px 18px;margin:14px 0;background:var(--g1);border:1px solid var(--g2)}
+.note b{display:block;color:var(--g7);margin-bottom:4px}
+.note p{font-size:.93rem;color:#334139}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 6px}
+.trio div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 12px;text-align:center}
+.trio b{display:grid;place-items:center;width:34px;height:34px;margin:0 auto 8px;border-radius:50%;background:var(--goldlt);color:#8A6414;font-family:var(--serif)}
+.trio span{font-size:.82rem;color:#334139;line-height:1.35;display:block}
+
+/* ---------- questions ---------- */
+.q{padding:18px 0;border-top:1px solid var(--line)}
+.q:first-of-type{border-top:0}
+.qt{font-weight:600;font-size:1rem;line-height:1.45;margin-bottom:12px;display:flex;gap:10px}
+.qn{flex:none;display:grid;place-items:center;min-width:26px;height:26px;border-radius:8px;background:var(--g1);color:var(--g6);font-size:.8rem;font-weight:800}
+.hint{font-weight:500;color:var(--muted);font-size:.82rem;margin-left:4px}
+.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.opt{border:1.5px solid var(--line);border-radius:14px;padding:10px 4px 8px;text-align:center;background:#fff;transition:all .18s;min-height:58px}
+.opt b{display:block;font-size:1.1rem;line-height:1.2;color:var(--g7)}
+.opt small{display:block;font-size:.66rem;color:var(--muted);line-height:1.2;margin-top:3px}
+.opt:hover{border-color:var(--g6);transform:translateY(-1px)}
+.opt.on{background:var(--g7);border-color:var(--g7);box-shadow:0 8px 18px -8px rgba(27,67,50,.7)}
+.opt.on b,.opt.on small{color:#fff}
+.opt.on.v5{background:linear-gradient(135deg,var(--g7),var(--g6))}
+.opt.on.v1,.opt.on.v2{background:#7A5A1A;border-color:#7A5A1A}
+.nps{grid-template-columns:repeat(11,1fr);gap:5px}
+.nps .opt{min-height:44px;padding:9px 0}
+.ends{display:flex;justify-content:space-between;font-size:.74rem;color:var(--muted);margin-top:6px}
+.miss .qt{color:#8A6414}
+.miss .scale .opt,.miss .chips .chip,.miss .in{border-color:var(--gold)}
+
+/* session cards */
+.sess{border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 12px;margin:12px 0;background:linear-gradient(180deg,#fff,#FBFCFB)}
+.sess h3{font-family:var(--serif);font-size:1.05rem;color:var(--g8);display:flex;gap:10px;align-items:flex-start;line-height:1.35}
+.sess h3 .qn{background:var(--goldlt);color:#8A6414}
+.sess p.d{font-size:.84rem;color:var(--muted);margin:4px 0 10px 36px}
+.mini{display:grid;grid-template-columns:86px 1fr;align-items:center;gap:8px;padding:6px 0}
+.mini > span{font-size:.8rem;font-weight:700;color:#3C4A42}
+.mini .scale{gap:6px}
+.mini .opt{min-height:38px;padding:7px 0;border-radius:11px}
+.mini .opt b{font-size:.95rem}
+.sess.miss{border-color:var(--gold);background:#FFFBF2}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.78rem;color:var(--muted);background:var(--g1);border-radius:12px;padding:10px 12px;margin-bottom:6px}
+.legend b{color:var(--g7)}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);border-radius:999px;padding:9px 15px;font-size:.9rem;background:#fff;transition:all .18s;text-align:left;line-height:1.3}
+.chip:hover{border-color:var(--g6)}
+.chip.on{background:var(--g7);border-color:var(--g7);color:#fff}
+.in{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;font-size:.98rem;background:#fff;transition:border-color .18s,box-shadow .18s;resize:vertical}
+.in:focus{outline:0;border-color:var(--g6);box-shadow:0 0 0 4px rgba(45,106,79,.12)}
+.commit{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;margin-bottom:10px}
+.commit b{display:grid;place-items:center;height:44px;font-family:var(--serif);color:var(--gold);font-size:1.1rem}
+
+/* nav */
+.nav{display:flex;gap:10px;align-items:center;padding:16px 22px 22px;border-top:1px solid var(--line);background:#fff}
+.back{padding:14px 18px;border-radius:14px;color:var(--g7);font-weight:700}
+.back:hover{background:var(--g1)}
+.next{margin-left:auto;padding:15px 26px;border-radius:14px;font-weight:800;color:#fff;letter-spacing:.01em;
+  background:linear-gradient(135deg,var(--g7),var(--g6));box-shadow:0 12px 24px -12px rgba(27,67,50,.8);transition:transform .15s}
+.next:hover{transform:translateY(-1px)}
+.next:disabled{opacity:.7;transform:none}
+.next.gold{background:linear-gradient(135deg,#B9861F,var(--gold2));color:var(--g9)}
+.err{color:#8A6414;font-size:.88rem;padding:0 22px 18px;min-height:1px;background:#fff}
+
+/* done */
+.done{padding:34px 22px 30px;text-align:center}
+.tick{width:74px;height:74px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:linear-gradient(135deg,var(--g7),var(--g6));box-shadow:0 14px 30px -12px rgba(27,67,50,.8)}
+.tick svg{width:36px;height:36px;stroke:#fff;stroke-width:3;fill:none;stroke-dasharray:40;stroke-dashoffset:40;animation:draw .6s .2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.mine{text-align:left;margin:22px 0 10px;border-radius:var(--r);padding:18px 20px;background:var(--goldlt);border:1px solid #EBD7A6}
+.mine b{color:#6E5012;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+.mine ol{margin:10px 0 0 20px;font-family:var(--serif);font-size:1.05rem;color:#3B2E10}
+.mine li{margin:6px 0}
+.small{font-size:.86rem;color:var(--muted)}
+.linkbtn{color:var(--g6);text-decoration:underline;font-weight:600}
+.print{margin-top:16px;padding:12px 20px;border-radius:12px;border:1.5px solid var(--g7);color:var(--g7);font-weight:700}
+
+footer{text-align:center;color:var(--muted);font-size:.8rem;padding:4px 16px 34px}
+footer a{color:var(--g6)}
+@media (max-width:520px){
+  .hero{padding:20px 16px 110px}.logo img{height:38px}.for{margin-top:34px}
+  .body{padding:22px 16px 6px}.top{padding:14px 16px 10px}.nav{padding:14px 16px 18px}.err{padding:0 16px 16px}
+  .opt small{font-size:.6rem}.mini{grid-template-columns:1fr}.mini > span{margin-bottom:-2px}
+  .nps{grid-template-columns:repeat(6,1fr)}.trio span{font-size:.76rem}
+}
+@media print{.hero,.top,.nav,.print,footer,.err{display:none}.wrap{margin:0}.card{box-shadow:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="brand">
+      <a class="logo" href="https://potentialunexplored.com" aria-label="Potential Unexplored Ltd"><img src="/assets/img/pul-logo.png" width="400" height="193" alt="Potential Unexplored Ltd"></a>
+      <span class="private"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Rikolto only</span>
+    </div>
+    <p class="for">Rikolto Uganda Team Workshop</p>
+    <h1>How were our <em>two days</em> together?</h1>
+    <p class="lead">Your honest feedback helps Rikolto build on what was agreed in Jinja, and helps us serve your team better.</p>
+    <div class="facts"><span>Jinja, 1 and 2 December 2026</span><span>About 8 minutes</span><span>Anonymous</span></div>
+  </div>
+</header>
+<div class="stripe"></div>
+
+<main class="wrap">
+  <div class="card" id="app"><div class="body"><p class="sub">Loading the form...</p></div></div>
+  <noscript><p style="padding:20px">Please turn on JavaScript to fill in this form.</p></noscript>
+</main>
+<footer>Potential Unexplored Ltd &nbsp;|&nbsp; +256 775 495 431 &nbsp;|&nbsp; <a href="mailto:info@potentialunexplored.com">info@potentialunexplored.com</a></footer>
+
+<script>
+(function(){
+'use strict';
+var ENDPOINT='https://script.google.com/macros/s/AKfycbz4TA60MMwRowFJujLeX_JA_v81z8s4cZI5kKACdZQ01kZDLO1ocpqF6EOyFMQp8XGY/exec';
+var KEY='pul-done-rikolto-workshop-2026';
+var RATE=['Very poor','Poor','Fair','Good','Excellent'];
+
+var OVERALL=[
+ 'Relevance of the workshop to my work and to Rikolto',
+ 'Clarity of the purpose and objectives',
+ 'How well the workshop was organised and run',
+ 'Competence and knowledge of the facilitator',
+ 'The facilitator’s ability to create a safe and open space',
+ 'Use of games, role plays and group work to bring out lessons',
+ 'How easily I can apply what I learned in my daily work',
+ 'Time management and pacing of the sessions',
+ 'The chance for me to share my views and be heard',
+ 'Overall value of the two days'
+];
+var SESSIONS=[
+ ['Opening remarks and the letter to participants','Why we came together, and how we agreed to show up.'],
+ ['Getting to know each other','Pair conversations, drawings and introducing a colleague.'],
+ ['Communication games','Drawing on the back, the whispered word and the passed gesture.'],
+ ['The rumour game','How one story spread through the whole room in minutes.'],
+ ['Disagreeing honourably','The 6 or 9 role play, empathy and seeing from the other side.'],
+ ['Five dysfunctions of a team','The word building game, from trust to results.'],
+ ['The manila puzzle','Strengths and gaps, finding our place, and knowing what success looks like.'],
+ ['Rikolto as a learning organisation','Teaching each other and growing capacity in changing times.'],
+ ['Leadership as influence','Working with and through people, and selling the vision.'],
+ ['What works well at Rikolto','Naming and appreciating our strengths.'],
+ ['What needs improving and my contribution','Areas to improve, and what each of us will do.'],
+ ['What finance and programme teams need from each other','Support that removes friction between teams.'],
+ ['Priority areas and group solutions','The top priorities and the solutions from the Simbas, Cheetahs and Rhinos.']
+];
+var DIMS=[['rel','Relevance'],['val','Value'],['del','Delivery']];
+var LESSONS=['Shorter, clearer communication','Asking what have you understood','Stopping rumours at the source','Disagreeing to agree, not to win','Building trust as the foundation','Holding each other accountable','Knowing what success looks like','Growth starts where blame ends','Teaching and learning from each other','Leading through influence'];
+var AREAS=['Requisition, payment and accountability','Staff capacity development','Fundraising and resource mobilisation','Staff welfare, motivation and growth','Physical meetings and team cohesion'];
+
+var A={}, steps=[], cur=0, app=document.getElementById('app');
+
+function el(t,a,h){var e=document.createElement(t);if(a)for(var k in a){if(k==='class')e.className=a[k];else e.setAttribute(k,a[k]);}if(h!==undefined)e.innerHTML=h;return e;}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+function scale(key,labels,small){
+  var row=el('div',{class:'scale',role:'radiogroup'});
+  labels.forEach(function(lab,i){
+    var b=el('button',{type:'button',class:'opt v'+(i+1),role:'radio','aria-checked':'false','aria-label':(i+1)+', '+lab},'<b>'+(i+1)+'</b>'+(small?'':'<small>'+esc(lab)+'</small>'));
+    b.onclick=function(){A[key]=i+1;[].forEach.call(row.children,function(x){x.classList.remove('on');x.setAttribute('aria-checked','false');});b.classList.add('on');b.setAttribute('aria-checked','true');var m=row.closest('.miss');if(m&&ready(m))m.classList.remove('miss');};
+    if(A[key]===i+1){b.classList.add('on');b.setAttribute('aria-checked','true');}
+    row.appendChild(b);
+  });
+  return row;
+}
+function ready(box){var ks=(box.getAttribute('data-keys')||'').split(',');return ks.every(function(k){var v=A[k];return v!==undefined&&v!==''&&!(Array.isArray(v)&&!v.length);});}
+function q(key,text,body,opt){opt=opt||{};var w=el('div',{class:'q','data-keys':opt.optional?'':key});
+  w.appendChild(el('p',{class:'qt'},(opt.n?'<span class="qn">'+opt.n+'</span>':'')+'<span>'+esc(text)+(opt.hint?' <span class="hint">'+esc(opt.hint)+'</span>':'')+'</span>'));
+  w.appendChild(body);return w;}
+function rateQ(key,text,n){return q(key,text,scale(key,RATE),{n:n});}
+function chips(key,options,o){o=o||{};var box=el('div',{class:'chips'});
+  options.forEach(function(t){var b=el('button',{type:'button',class:'chip'},esc(t));
+    b.onclick=function(){
+      if(!o.max){[].forEach.call(box.children,function(x){x.classList.remove('on');});b.classList.add('on');A[key]=t;}
+      else{var l=(A[key]||[]).slice(),i=l.indexOf(t);if(i>=0){l.splice(i,1);b.classList.remove('on');}else{if(l.length>=o.max)return;l.push(t);b.classList.add('on');}A[key]=l;}
+      var m=box.closest('.miss');if(m&&ready(m))m.classList.remove('miss');};
+    var v=A[key];if(v===t||(Array.isArray(v)&&v.indexOf(t)>=0))b.classList.add('on');box.appendChild(b);});
+  return box;}
+function text(key,line,ph){var i=line?el('input',{type:'text',class:'in',maxlength:'160',placeholder:ph||''}):el('textarea',{class:'in',rows:'3',maxlength:'1200',placeholder:ph||''});
+  if(A[key])i.value=A[key];i.oninput=function(){A[key]=i.value.trim();var m=i.closest('.miss');if(m&&ready(m))m.classList.remove('miss');};return i;}
+function step(kicker,title,sub,blocks,o){var s=el('div',{class:'step'});
+  s.appendChild(el('p',{class:'kicker'},esc(kicker)));s.appendChild(el('h2',{},esc(title)));if(sub)s.appendChild(el('p',{class:'sub'},sub));
+  blocks.forEach(function(b){if(b)s.appendChild(b);});s._o=o||{};return s;}
+function sessionCard(i){var k='S'+(i+1),c=el('div',{class:'sess','data-keys':DIMS.map(function(d){return k+d[0];}).join(',')});
+  c.appendChild(el('h3',{},'<span class="qn">'+(i+1)+'</span><span>'+esc(SESSIONS[i][0])+'</span>'));
+  c.appendChild(el('p',{class:'d'},esc(SESSIONS[i][1])));
+  DIMS.forEach(function(d){var r=el('div',{class:'mini'});r.appendChild(el('span',{},d[1]));r.appendChild(scale(k+d[0],RATE,true));c.appendChild(r);});
+  return c;}
+var legend='<div class="legend"><span><b>Relevance</b> how much it matters to Rikolto</span><span><b>Value</b> how much I gained</span><span><b>Delivery</b> how well it was run</span><span>1 Very poor, 5 Excellent</span></div>';
+
+function build(){
+  var welcome=step('Welcome','Before we begin','Thank you for two days of honest and mature conversation in Jinja. This short form looks back at the workshop, session by session, and then forward to what each of us will do next.',[
+    el('div',{class:'trio'},'<div><b>1</b><span>Rate the workshop</span></div><div><b>2</b><span>Rate each session</span></div><div><b>3</b><span>Share your commitments</span></div>'),
+    el('div',{class:'note'},'<b>Your answers are private</b><p>We do not ask for your name. Only Potential Unexplored sees individual answers. Rikolto receives one combined summary, and any comment shared is never linked to a person.</p>'),
+    q('team','Which part of the team are you in?',chips('team',['Programmes','Finance and Operations','Management','Administration and Support','Prefer not to say']),{hint:'Optional',optional:true})
+  ]);
+  var overall=step('Part one','The workshop overall','Please rate each statement. 1 is very poor and 5 is excellent.',OVERALL.map(function(t,i){return rateQ('A'+(i+1),t,i+1);}));
+  var s1=el('div');s1.innerHTML=legend;
+  var sA=step('Part two','Building the foundation','Rate each session for relevance, value and delivery.',[s1].concat(SESSIONS.slice(0,9).map(function(x,i){return sessionCard(i);})));
+  var s2=el('div');s2.innerHTML=legend;
+  var sB=step('Part two, continued','Working on solutions','The practical sessions, where the team turned lessons into actions.',[s2].concat(SESSIONS.slice(9).map(function(x,i){return sessionCard(i+9);})));
+  var ahead=step('Part three','Looking ahead','A few quick choices.',[
+    q('best','Which session was most valuable to you?',chips('best',SESSIONS.map(function(s){return s[0];}))),
+    q('lessons','Which ideas will make the biggest difference at Rikolto?',chips('lessons',LESSONS,{max:2}),{hint:'Pick up to 2'}),
+    q('focus','Which priority area should the team move on first?',chips('focus',AREAS)),
+    q('confident','How confident are you that the resolutions will be put into action?',chips('confident',['Very confident','Fairly confident','Not sure','Not confident'])),
+    (function(){var w=q('nps','How likely are you to recommend Potential Unexplored to another team or organisation?',el('div'));var row=scale('nps',['0','1','2','3','4','5','6','7','8','9','10'],true);
+      row.className='scale nps';[].forEach.call(row.children,function(b,i){b.querySelector('b').textContent=i;b.onclick=(function(v,bb){return function(){A.nps=v;[].forEach.call(row.children,function(x){x.classList.remove('on');});bb.classList.add('on');w.classList.remove('miss');};})(i,b);if(A.nps===i)b.classList.add('on');});
+      w.replaceChild(row,w.lastChild);w.appendChild(el('p',{class:'ends'},'<span>Not at all likely</span><span>Extremely likely</span>'));return w;})()
+  ]);
+  var cBox=el('div');[1,2,3].forEach(function(n){var r=el('div',{class:'commit'});r.appendChild(el('b',{},n));r.appendChild(text('C'+n,true,n===1?'For example, I will submit complete requisitions on time':''));cBox.appendChild(r);});
+  var reflect=step('Part four','In your own words','Only the first commitment is required. Everything else is optional, so share as much or as little as you like.',[
+    q('C1','My commitments going forward. What should colleagues expect from me?',cBox,{hint:'At least one'}),
+    q('stood','What stood out most for you during the two days, and why?',text('stood'),{optional:true,hint:'Optional'}),
+    q('differently','What will you start doing, stop doing or do differently?',text('differently'),{optional:true,hint:'Optional'}),
+    q('support','What support would you need to keep your commitments?',text('support',false,'From your supervisor, colleagues or management'),{optional:true,hint:'Optional'}),
+    q('better','What could have made the workshop better?',text('better'),{optional:true,hint:'Optional'}),
+    q('topics','Which topics would you like covered in future sessions, coaching or training?',text('topics'),{optional:true,hint:'Optional'}),
+    q('testimonial','In a sentence or two, how would you describe this workshop to a colleague?',text('testimonial'),{optional:true,hint:'Optional'}),
+    q('quote','May we quote what you wrote above?',chips('quote',['Yes, without my name','Yes, with my name and role','No']),{optional:true,hint:'Optional'}),
+    q('quoteName','Only if you chose to be quoted by name, your name and role',text('quoteName',true),{optional:true,hint:'Optional'})
+  ],{last:true});
+  steps=[welcome,overall,sA,sB,ahead,reflect];
+}
+
+function render(){
+  app.innerHTML='';
+  var pct=Math.round((cur+1)/steps.length*100);
+  app.appendChild(el('div',{class:'top'},'<div class="bar"><i style="width:'+Math.max(4,pct-100/steps.length)+'%"></i></div><div class="meta"><span>Step <b>'+(cur+1)+'</b> of '+steps.length+'</span><span>'+pct+'%</span></div>'));
+  var body=el('div',{class:'body'});body.appendChild(steps[cur]);app.appendChild(body);
+  requestAnimationFrame(function(){var i=app.querySelector('.bar i');if(i)i.style.width=pct+'%';});
+  var nav=el('div',{class:'nav'});
+  if(cur>0){var b=el('button',{type:'button',class:'back'},'← Back');b.onclick=function(){cur--;render();up();};nav.appendChild(b);}
+  var last=!!steps[cur]._o.last,n=el('button',{type:'button',class:'next'+(last?' gold':'')},last?'Submit my evaluation':(cur===0?'Let us begin →':'Next →'));
+  n.onclick=function(){if(!check())return;if(last){send(n);return;}cur++;render();up();};
+  nav.appendChild(n);app.appendChild(nav);app.appendChild(el('p',{class:'err',id:'err'},''));
+}
+function up(){app.scrollIntoView({behavior:'smooth',block:'start'});}
+function check(){
+  var miss=[];steps[cur].querySelectorAll('[data-keys]').forEach(function(b){if(!b.getAttribute('data-keys'))return;if(!ready(b)){b.classList.add('miss');miss.push(b);}});
+  var e=document.getElementById('err');
+  if(miss.length){e.textContent=miss.length===1?'Please complete the question marked in gold.':'Please complete the '+miss.length+' questions marked in gold.';miss[0].scrollIntoView({behavior:'smooth',block:'center'});return false;}
+  e.textContent='';return true;
+}
+function avg(a){var v=a.filter(function(x){return typeof x==='number';});return v.length?(Math.round(v.reduce(function(s,x){return s+x;},0)/v.length*10)/10).toFixed(1):'';}
+
+function send(btn){
+  btn.disabled=true;btn.textContent='Sending, please wait...';
+  document.getElementById('err').textContent='This can take up to half a minute. Please keep this page open.';
+  var f=new URLSearchParams();
+  f.set('_form','assessment');f.set('_page',location.pathname);
+  f.set('Form','Day Evaluation');f.set('Client Code','RIKOLTO');f.set('Organisation','Rikolto Uganda');
+  f.set('Event','Two-day workshop, Jinja, 1 and 2 December 2026');
+  if(A.team)f.set('Role',A.team);
+  f.set('Day Average',avg(OVERALL.map(function(x,i){return A['A'+(i+1)];})));
+  f.set('Sessions Average',avg([].concat.apply([],SESSIONS.map(function(x,i){return DIMS.map(function(d){return A['S'+(i+1)+d[0]];});}))));
+  OVERALL.forEach(function(t,i){f.set('A'+(i+1)+' '+t,String(A['A'+(i+1)]));});
+  SESSIONS.forEach(function(s,i){DIMS.forEach(function(d){f.set('S'+(i+1<10?'0':'')+(i+1)+' '+s[0]+' ('+d[1]+')',String(A['S'+(i+1)+d[0]]));});});
+  var map={best:'Most Valuable Session',lessons:'Biggest Difference Ideas',focus:'Move On First',confident:'Confidence In Action',nps:'Recommend 0 To 10',
+    C1:'Commitment 1',C2:'Commitment 2',C3:'Commitment 3',stood:'Stood Out Most',differently:'Will Do Differently',support:'Support Needed',better:'Could Be Better',topics:'Future Topics',testimonial:'Testimonial',quote:'May Quote',quoteName:'Name For Quote'};
+  Object.keys(map).forEach(function(k){var v=A[k];if(v===undefined||v==='')return;f.set(map[k],Array.isArray(v)?v.join('; '):String(v));});
+  var ok=function(){try{localStorage.setItem(KEY,new Date().toISOString());}catch(x){}thanks();};
+  fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:f}).then(ok,function(){
+    btn.disabled=false;btn.textContent='Try again';document.getElementById('err').textContent='We could not send your answers. Please check your internet connection and press Try again.';
+  });
+}
+function thanks(){
+  var c=[A.C1,A.C2,A.C3].filter(Boolean);
+  app.innerHTML='<div class="done step"><div class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>'+
+    '<p class="kicker">Received with thanks</p><h2>Thank you for your feedback</h2>'+
+    '<p class="sub" style="max-width:520px;margin:0 auto">Your evaluation has reached Potential Unexplored. Perhaps the small steps taken in the weeks ahead will matter most, so here are your own words to keep.</p>'+
+    (c.length?'<div class="mine"><b>My commitments</b><ol>'+c.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ol></div>':'')+
+    '<button type="button" class="print" onclick="window.print()">Save or print my commitments</button>'+
+    '<p class="small" style="margin-top:22px">To talk to us, call or WhatsApp +256 775 495 431, or write to info@potentialunexplored.com.</p></div>';
+  up();
+}
+function already(){
+  app.innerHTML='<div class="done step"><div class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><p class="kicker">Thank you</p><h2>You have already filled this in</h2>'+
+    '<p class="sub" style="max-width:500px;margin:0 auto">Your evaluation from this phone or computer has already reached us. Each person fills the form only once.</p>'+
+    '<p class="small" style="margin-top:20px">Is a colleague using this device? <button type="button" class="linkbtn" id="fresh">Start a fresh form for them</button></p></div>';
+  document.getElementById('fresh').onclick=function(){try{localStorage.removeItem(KEY);}catch(x){}start();};
+}
+function start(){A={};cur=0;build();render();}
+var done=null;try{done=localStorage.getItem(KEY);}catch(x){}
+if(done)already();else start();
+})();
+</script>
+</body>
+</html>
