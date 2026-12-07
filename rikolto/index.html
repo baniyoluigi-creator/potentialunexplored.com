@@ -158,7 +158,7 @@ footer a{color:var(--g6)}
     <p class="for">Rikolto Uganda Team Workshop</p>
     <h1>How were our <em>two days</em> together?</h1>
     <p class="lead">Your honest feedback helps Rikolto build on what was agreed in Jinja, and helps us serve your team better.</p>
-    <div class="facts"><span>Jinja, 1 and 2 December 2026</span><span>About 8 minutes</span><span>Anonymous</span></div>
+    <div class="facts"><span>Jinja, 1 and 2 December 2026</span><span>About 10 minutes</span><span>Anonymous</span></div>
   </div>
 </header>
 <div class="stripe"></div>
@@ -205,6 +205,17 @@ var SESSIONS=[
 ];
 var DIMS=[['rel','Relevance'],['val','Value'],['del','Delivery']];
 var LESSONS=['Shorter, clearer communication','Asking what have you understood','Stopping rumours at the source','Disagreeing to agree, not to win','Building trust as the foundation','Holding each other accountable','Knowing what success looks like','Growth starts where blame ends','Teaching and learning from each other','Leading through influence'];
+var RELV=['Not relevant','Slightly','Fairly','Relevant','Highly relevant'];
+var GROW=[
+ ['Leadership and management coaching for managers','One-to-one and group coaching for managers and those stepping into new roles in the new structure.'],
+ ['Leadership development for all staff','Self-leadership, influence, ownership and accountability, since every staff member leads in their own role.'],
+ ['Team building and trust retreats','Building on Jinja to deepen trust, communication and collaboration across teams and countries.'],
+ ['Communication, feedback and healthy conflict','Practical skills for honest conversations, giving and receiving feedback, and disagreeing well.'],
+ ['Life beyond formal employment','Financial wellness, saving and investing, side enterprises and preparing for life after a job or contract.'],
+ ['Designing sustainable, community-owned projects','Using participatory approaches such as ERI and GALS so communities own the change and projects cost less to run and last longer.'],
+ ['Training of trainers for internal learning','Equipping staff to teach colleagues well, so Rikolto grows as a learning organisation.'],
+ ['Life readiness mentorship for staff children','Places for staff sons and daughters at the Boys to Men and Girls Life Readiness camps, as a staff welfare benefit.']
+];
 var AREAS=['Requisition, payment and accountability','Staff capacity development','Fundraising and resource mobilisation','Staff welfare, motivation and growth','Physical meetings and team cohesion'];
 
 var A={}, steps=[], cur=0, app=document.getElementById('app');
@@ -249,7 +260,7 @@ var legend='<div class="legend"><span><b>Relevance</b> how much it matters to Ri
 
 function build(){
   var welcome=step('Welcome','Before we begin','Thank you for two days of honest and mature conversation in Jinja. This short form looks back at the workshop, session by session, and then forward to what each of us will do next.',[
-    el('div',{class:'trio'},'<div><b>1</b><span>Rate the workshop</span></div><div><b>2</b><span>Rate each session</span></div><div><b>3</b><span>Share your commitments</span></div>'),
+    el('div',{class:'trio'},'<div><b>1</b><span>Rate the workshop</span></div><div><b>2</b><span>Rate each session</span></div><div><b>3</b><span>Look ahead and commit</span></div>'),
     el('div',{class:'note'},'<b>Your answers are private</b><p>We do not ask for your name. Only Potential Unexplored sees individual answers. Rikolto receives one combined summary, and any comment shared is never linked to a person.</p>'),
     q('team','Which part of the team are you in?',chips('team',['Programmes','Finance and Operations','Management','Administration and Support','Prefer not to say']),{hint:'Optional',optional:true})
   ]);
@@ -267,8 +278,17 @@ function build(){
       row.className='scale nps';[].forEach.call(row.children,function(b,i){b.querySelector('b').textContent=i;b.onclick=(function(v,bb){return function(){A.nps=v;[].forEach.call(row.children,function(x){x.classList.remove('on');});bb.classList.add('on');w.classList.remove('miss');};})(i,b);if(A.nps===i)b.classList.add('on');});
       w.replaceChild(row,w.lastChild);w.appendChild(el('p',{class:'ends'},'<span>Not at all likely</span><span>Extremely likely</span>'));return w;})()
   ]);
+  var gLeg=el('div');gLeg.innerHTML='<div class="legend"><span>1 Not relevant</span><span>3 Fairly relevant</span><span>5 Highly relevant</span></div>';
+  var grow=step('Part four','Growing further together','The workshop opened many conversations. How relevant would further support in these areas be for you and your team?',[
+    q('kInterest','Would further capacity building from Potential Unexplored be useful to the team?',chips('kInterest',['Yes, very useful','Yes, somewhat','Not sure','Not at the moment'])),
+    gLeg
+  ].concat(GROW.map(function(g,i){var w=q('K'+(i+1),g[0],scale('K'+(i+1),RELV),{n:i+1});w.insertBefore(el('p',{class:'sub',style:'margin:-6px 0 12px 36px;font-size:.86rem'},esc(g[1])),w.lastChild);return w;})).concat([
+    q('kFirst','If Rikolto could take up only one of these next, which should it be?',chips('kFirst',GROW.map(function(g){return g[0];}))),
+    q('kFormat','Which formats would work best for you?',chips('kFormat',['One-day workshop','Two to three day retreat','Short sessions spread over a few months','One-to-one coaching','Online sessions'],{max:2}),{hint:'Pick up to 2'}),
+    q('kOther','Any other capacity building need you would like to suggest?',text('kOther'),{optional:true,hint:'Optional'})
+  ]));
   var cBox=el('div');[1,2,3].forEach(function(n){var r=el('div',{class:'commit'});r.appendChild(el('b',{},n));r.appendChild(text('C'+n,true,n===1?'For example, I will submit complete requisitions on time':''));cBox.appendChild(r);});
-  var reflect=step('Part four','In your own words','Only the first commitment is required. Everything else is optional, so share as much or as little as you like.',[
+  var reflect=step('Part five','In your own words','Only the first commitment is required. Everything else is optional, so share as much or as little as you like.',[
     q('C1','My commitments going forward. What should colleagues expect from me?',cBox,{hint:'At least one'}),
     q('stood','What stood out most for you during the two days, and why?',text('stood'),{optional:true,hint:'Optional'}),
     q('differently','What will you start doing, stop doing or do differently?',text('differently'),{optional:true,hint:'Optional'}),
@@ -279,7 +299,7 @@ function build(){
     q('quote','May we quote what you wrote above?',chips('quote',['Yes, without my name','Yes, with my name and role','No']),{optional:true,hint:'Optional'}),
     q('quoteName','Only if you chose to be quoted by name, your name and role',text('quoteName',true),{optional:true,hint:'Optional'})
   ],{last:true});
-  steps=[welcome,overall,sA,sB,ahead,reflect];
+  steps=[welcome,overall,sA,sB,ahead,grow,reflect];
 }
 
 function render(){
@@ -315,7 +335,8 @@ function send(btn){
   f.set('Sessions Average',avg([].concat.apply([],SESSIONS.map(function(x,i){return DIMS.map(function(d){return A['S'+(i+1)+d[0]];});}))));
   OVERALL.forEach(function(t,i){f.set('A'+(i+1)+' '+t,String(A['A'+(i+1)]));});
   SESSIONS.forEach(function(s,i){DIMS.forEach(function(d){f.set('S'+(i+1<10?'0':'')+(i+1)+' '+s[0]+' ('+d[1]+')',String(A['S'+(i+1)+d[0]]));});});
-  var map={best:'Most Valuable Session',lessons:'Biggest Difference Ideas',focus:'Move On First',confident:'Confidence In Action',nps:'Recommend 0 To 10',
+  GROW.forEach(function(g,i){f.set('K'+(i+1)+' Need: '+g[0],String(A['K'+(i+1)]));});
+  var map={kInterest:'Further Capacity Building Useful',kFirst:'Capacity Building First Choice',kFormat:'Preferred Formats',kOther:'Other Capacity Needs',best:'Most Valuable Session',lessons:'Biggest Difference Ideas',focus:'Move On First',confident:'Confidence In Action',nps:'Recommend 0 To 10',
     C1:'Commitment 1',C2:'Commitment 2',C3:'Commitment 3',stood:'Stood Out Most',differently:'Will Do Differently',support:'Support Needed',better:'Could Be Better',topics:'Future Topics',testimonial:'Testimonial',quote:'May Quote',quoteName:'Name For Quote'};
   Object.keys(map).forEach(function(k){var v=A[k];if(v===undefined||v==='')return;f.set(map[k],Array.isArray(v)?v.join('; '):String(v));});
   var ok=function(){try{localStorage.setItem(KEY,new Date().toISOString());}catch(x){}thanks();};
