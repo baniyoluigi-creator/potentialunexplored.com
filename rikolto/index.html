@@ -273,7 +273,7 @@ function build(){
     q('lessons','Which ideas will make the biggest difference at Rikolto?',chips('lessons',LESSONS,{max:2}),{hint:'Pick up to 2'}),
     q('focus','Which priority area should the team move on first?',chips('focus',AREAS)),
     q('confident','How confident are you that the resolutions will be put into action?',chips('confident',['Very confident','Fairly confident','Not sure','Not confident'])),
-    q('nps','Would you recommend Potential Unexplored to another team or organisation?',chips('nps',['Definitely yes','Probably yes','Not sure','Probably not','Definitely not']))
+    q('nps','Would you recommend Potential Unexplored to another team or organisation?',chips('nps',['Definitely yes','Yes','Not sure','No','Definitely no']))
   ]);
   var gLeg=el('div');gLeg.innerHTML='<div class="legend"><span>How relevant is each area?</span><span>1 Not relevant</span><span>3 Fairly relevant</span><span>5 Highly relevant</span></div>';
   var grow=step('Part four','Continuing the learning','During our two days in Jinja, many of you spoke of a strong desire for learning to continue, from one another and from outside support, so that Rikolto keeps growing as a learning organisation. This part simply captures which areas matter most to you, so that any future learning fits the real needs of the team.',[
