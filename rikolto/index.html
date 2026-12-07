@@ -273,9 +273,7 @@ function build(){
     q('lessons','Which ideas will make the biggest difference at Rikolto?',chips('lessons',LESSONS,{max:2}),{hint:'Pick up to 2'}),
     q('focus','Which priority area should the team move on first?',chips('focus',AREAS)),
     q('confident','How confident are you that the resolutions will be put into action?',chips('confident',['Very confident','Fairly confident','Not sure','Not confident'])),
-    (function(){var w=q('nps','How likely are you to recommend Potential Unexplored to another team or organisation?',el('div'));var row=scale('nps',['0','1','2','3','4','5','6','7','8','9','10'],true);
-      row.className='scale nps';[].forEach.call(row.children,function(b,i){b.querySelector('b').textContent=i;b.onclick=(function(v,bb){return function(){A.nps=v;[].forEach.call(row.children,function(x){x.classList.remove('on');});bb.classList.add('on');w.classList.remove('miss');};})(i,b);if(A.nps===i)b.classList.add('on');});
-      w.replaceChild(row,w.lastChild);w.appendChild(el('p',{class:'ends'},'<span>Not at all likely</span><span>Extremely likely</span>'));return w;})()
+    q('nps','Would you recommend Potential Unexplored to another team or organisation?',chips('nps',['Definitely yes','Probably yes','Not sure','Probably not','Definitely not']))
   ]);
   var gLeg=el('div');gLeg.innerHTML='<div class="legend"><span>How relevant is each area?</span><span>1 Not relevant</span><span>3 Fairly relevant</span><span>5 Highly relevant</span></div>';
   var grow=step('Part four','Continuing the learning','During our two days in Jinja, many of you spoke of a strong desire for learning to continue, from one another and from outside support, so that Rikolto keeps growing as a learning organisation. This part simply captures which areas matter most to you, so that any future learning fits the real needs of the team.',[
@@ -335,7 +333,7 @@ function send(btn){
   OVERALL.forEach(function(t,i){f.set('A'+(i+1)+' '+t,String(A['A'+(i+1)]));});
   SESSIONS.forEach(function(s,i){DIMS.forEach(function(d){f.set('S'+(i+1<10?'0':'')+(i+1)+' '+s[0]+' ('+d[1]+')',String(A['S'+(i+1)+d[0]]));});});
   GROW.forEach(function(g,i){f.set('K'+(i+1)+' Need: '+g[0],String(A['K'+(i+1)]));});
-  var map={kInterest:'Further Capacity Building Useful',kFirst:'Capacity Building First Choice',kFormat:'Preferred Formats',kOther:'Other Capacity Needs',best:'Most Valuable Session',lessons:'Biggest Difference Ideas',focus:'Move On First',confident:'Confidence In Action',nps:'Recommend 0 To 10',
+  var map={kInterest:'Further Capacity Building Useful',kFirst:'Capacity Building First Choice',kFormat:'Preferred Formats',kOther:'Other Capacity Needs',best:'Most Valuable Session',lessons:'Biggest Difference Ideas',focus:'Move On First',confident:'Confidence In Action',nps:'Would Recommend',
     C1:'Commitment 1',C2:'Commitment 2',C3:'Commitment 3',stood:'Stood Out Most',differently:'Will Do Differently',support:'Support Needed',better:'Could Be Better',topics:'Future Topics',testimonial:'Testimonial',quote:'May Quote',quoteName:'Name For Quote'};
   Object.keys(map).forEach(function(k){var v=A[k];if(v===undefined||v==='')return;f.set(map[k],Array.isArray(v)?v.join('; '):String(v));});
   var ok=function(){try{localStorage.setItem(KEY,new Date().toISOString());}catch(x){}thanks();};
