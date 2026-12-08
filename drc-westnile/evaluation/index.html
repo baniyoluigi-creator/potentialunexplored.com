@@ -159,7 +159,7 @@ footer a{color:var(--g6)}
     <p class="for">DRC Uganda, West Nile Team Building</p>
     <h1>How were our <em>two days</em> together?</h1>
     <p class="lead">Your honest feedback helps DRC build on the two days, and helps us serve your team better next time.</p>
-    <div class="facts"><span>Ara Fish Lodge, 26 and 27 November 2026</span><span>About 8 minutes</span><span>Anonymous</span></div>
+    <div class="facts"><span>Arra Fishing Lodge, 26 and 27 November 2026</span><span>About 8 minutes</span><span>Anonymous</span></div>
   </div>
 </header>
 <div class="stripe"></div>
@@ -229,7 +229,7 @@ function sessionCard(i){var k='S'+(i+1),c=el('div',{class:'sess','data-keys':k})
 var legend='<div class="legend"><span>How valuable was each session to you?</span><span>1 Very poor</span><span>5 Excellent</span></div>';
 
 function build(){
-  var welcome=step('Welcome','Before we begin','Thank you for two days of fun, learning and connection at Ara Fish Lodge, Adjumani. This short form looks back at the event, session by session, and then forward to what each of us will carry into our work.',[
+  var welcome=step('Welcome','Before we begin','Thank you for two days of fun, learning and connection at Arra Fishing Lodge, Adjumani. This short form looks back at the event, session by session, and then forward to what each of us will carry into our work.',[
     el('div',{class:'trio'},'<div><b>1</b><span>Rate the two days</span></div><div><b>2</b><span>Rate each session</span></div><div><b>3</b><span>Look ahead and commit</span></div>'),
     el('div',{class:'note'},'<b>Your answers are private</b><p>We do not ask for your name. Only Potential Unexplored sees individual answers. DRC receives one combined summary, and any comment shared is never linked to a person.</p>'),
     q('team','What kind of work do you do?',chips('team',['Programmes','Support functions','Management','Prefer not to say']),{hint:'Optional',optional:true}),
@@ -296,7 +296,7 @@ function send(btn){
   var f=new URLSearchParams();
   f.set('_form','assessment');f.set('_page',location.pathname);
   f.set('Form','Day Evaluation');f.set('Client Code','DRC-WESTNILE');f.set('Organisation','DRC Uganda, West Nile');
-  f.set('Event','Two-day team building, Ara Fish Lodge, Adjumani, 26 and 27 November 2026');
+  f.set('Event','Two-day team building, Arra Fishing Lodge, Adjumani, 26 and 27 November 2026');
   if(A.team)f.set('Role',A.team);if(A.leads)f.set('Leads Others',A.leads);
   f.set('Day Average',avg(OVERALL.map(function(x,i){return A['A'+(i+1)];})));
   f.set('Sessions Average',avg(SESSIONS.map(function(x,i){return A['S'+(i+1)];})));
