@@ -144,9 +144,20 @@ main section.h-seed, main section.h-close { padding: 0; }
 
 /* ---------- clients ---------- */
 .h-clients { background: var(--h-forest); padding: 52px 0 !important; position: relative; }
-.h-client-wall { font-size: clamp(1rem, 2.6vw, 1.3rem); line-height: 1.9; color: rgba(255,255,255,0.9); }
-.h-client-wall span { white-space: nowrap; }
-.h-client-wall span:not(:last-child)::after { content: '\25C6'; color: var(--h-gold); font-size: 0.55em; margin: 0 0.75em; vertical-align: 0.25em; }
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 600; font-display: swap;
+  src: url('../fonts/montserrat-latin-600-normal.woff2') format('woff2'); }
+.h-clients, .h-clients h2, .h-clients h3, .h-clients li { font-family: 'Montserrat', Arial, sans-serif; font-style: normal; }
+.h-clients-title { margin: 0 0 28px; font-size: clamp(1.5rem, 4.2vw, 1.9rem); line-height: 1.25; font-weight: 700; color: #fff; }
+.h-client-groups { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.h-client-group { background: var(--h-cream); color: var(--h-forest); border-radius: 12px; padding: 22px; }
+.h-client-group-gold { background: var(--h-goldlt); }
+.h-client-group h3 { margin: 0 0 16px; font-size: 17px; line-height: 1.3; font-weight: 700; color: inherit; }
+.h-client-group ul { list-style: none; margin: 0; padding: 0; }
+.h-client-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.h-client-chips li { margin: 0; background: var(--h-forest); color: #fff; font-size: 15px; line-height: 1.35; font-weight: 600; padding: 10px 16px; border-radius: 8px; }
+.h-client-countries { background: var(--h-gold); color: var(--h-ink); }
+.h-client-countries ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(160px, 45%), 1fr)); gap: 14px 12px; }
+.h-client-countries li { margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700; }
 
 /* ---------- testimonials ---------- */
 .h-voices { background: var(--h-cream); padding: 60px 0 !important; overflow: hidden; }
