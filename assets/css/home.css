@@ -147,7 +147,6 @@ main section.h-seed, main section.h-close { padding: 0; }
 .h-client-wall { font-size: clamp(1rem, 2.6vw, 1.3rem); line-height: 1.9; color: rgba(255,255,255,0.9); }
 .h-client-wall span { white-space: nowrap; }
 .h-client-wall span:not(:last-child)::after { content: '\25C6'; color: var(--h-gold); font-size: 0.55em; margin: 0 0.75em; vertical-align: 0.25em; }
-.h-client-wall span:nth-child(3n+1) { font-style: italic; }
 
 /* ---------- testimonials ---------- */
 .h-voices { background: var(--h-cream); padding: 60px 0 !important; overflow: hidden; }
