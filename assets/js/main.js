@@ -9,7 +9,7 @@ var SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbz4TA60MMwRowFJujL
 /* The receiving script files messages under 'contact' and everything else under 'apply'.
    Each entry is also labelled so PUL forms can be told apart in the sheet. */
 var SHEET_FORM_TYPE = { 'contact': 'contact', 'support': 'contact', 'institutional': 'contact', 'mep': 'mep', 'reunion': 'contact', 'girls-rising': 'apply', 'orders': 'apply', 'payments': 'apply' };
-var SHEET_FORM_LABEL = { 'contact': 'General enquiry', 'support': 'Support enquiry', 'institutional': 'Institutional enquiry', 'mep': 'MEP Masterclass application', 'reunion': 'Ready for 2027 registration', 'girls-rising': 'Girls Rising waiting list', 'orders': 'Book or course order', 'payments': 'Payment notice' };
+var SHEET_FORM_LABEL = { 'contact': 'General enquiry', 'support': 'Support enquiry', 'institutional': 'Institutional enquiry', 'mep': 'MEP Masterclass application', 'reunion': 'Plan Your 2027 registration', 'girls-rising': 'Girls Rising waiting list', 'orders': 'Book or course order', 'payments': 'Payment notice' };
 function prepareSheetBody(body, key) {
   var name = body.get('Full Name') || body.get('registrant_name') || body.get('full_name') || body.get('name') ||
     (((body.get('first_name') || '') + ' ' + (body.get('last_name') || '')).trim());
@@ -265,7 +265,7 @@ closeModal = function (id) {
 document.addEventListener('DOMContentLoaded', function () {
   var THANKS = {
     'mep': ['Thank you. Your application has been received.', 'One more step to secure your place. Pay using the details below, then send us your proof of payment. We confirm your place within 24 hours of receiving it.'],
-    'reunion': ['Thank you. We have received your registration.', 'To confirm your place, please pay by Mobile Money using the details below. If you have already paid, just send Patricia your confirmation message.'],
+    'reunion': ['Thank you. We have received your registration.', 'To confirm your place, please pay by Mobile Money using the details below. If you have already paid, just send Banio your confirmation message.'],
     'girls-rising': ['Thank you. You are on the waiting list.', 'We will contact you as soon as the next intake date is confirmed.'],
     'orders': ['Thank you. Your request has been received.', 'We will confirm availability and payment options within 24 hours.']
   };
