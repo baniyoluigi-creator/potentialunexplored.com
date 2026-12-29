@@ -135,16 +135,16 @@
         <div class="htp">
           <h2 class="reg-step-label" style="margin-top:8px;">Pay by Mobile Money</h2>
           <div class="htp-account">
-            <div class="htp-row"><div><span class="htp-label">Send to</span><strong id="htp-num" class="htp-big">0775 495 431</strong></div><button type="button" class="htp-copy" data-copy="htp-num">Copy</button></div>
-            <div class="htp-row"><div><span class="htp-label">Name</span><strong>Nobert Luiji Banio</strong></div></div>
+            <div class="htp-row"><div><span class="htp-label">Send to</span><strong id="htp-num" class="htp-big">0775 502 323</strong></div><button type="button" class="htp-copy" data-copy="htp-num">Copy</button></div>
+            <div class="htp-row"><div><span class="htp-label">Name</span><strong>Kokora Patricia</strong></div></div>
             <div class="htp-row"><div><span class="htp-label">Amount</span><strong id="r27Pay">UGX 50,000</strong></div></div>
           </div>
           <ol class="htp-steps">
             <li>Send the amount to the number above from your Mobile Money.</li>
-            <li>Check that the name that appears is <b>Nobert Luiji Banio</b> before you enter your PIN.</li>
-            <li>Send Banio the confirmation message on WhatsApp, so that your place can be confirmed.</li>
+            <li>Check that the name that appears is <b>Kokora Patricia</b> before you enter your PIN.</li>
+            <li>Send Patricia the confirmation message on WhatsApp, so that she can confirm your place.</li>
           </ol>
-          <div class="htp-actions"><a class="htp-btn htp-btn-wa" id="r27Wa" target="_blank" rel="noopener" href="https://wa.me/256775495431">Send proof of payment</a></div>
+          <div class="htp-actions"><a class="htp-btn htp-btn-wa" id="r27Wa" target="_blank" rel="noopener" href="https://wa.me/256775502323">Send proof to Patricia</a></div>
           <div class="htp-note">This number is for the Plan Your 2027 event only. Payments for our other programmes still go to our Centenary Bank account.</div>
         </div>
       </div>
@@ -163,7 +163,7 @@
     $('r27Total').textContent='UGX '+t;$('r27Pay').textContent='UGX '+t+(c>1?' for '+c+' people':'');
     $('r27Amount').value=t;$('r27Others').hidden=c<2;
     name=$('r-name').value.trim();
-    $('r27Wa').href='https://wa.me/256775495431?text='+encodeURIComponent('Hello Banio, I have registered for Plan Your 2027 on 9 January. My name is '+(name||'___')+'. I have paid UGX '+t+(c>1?' for '+c+' people':'')+'. Here is my confirmation message.');
+    $('r27Wa').href='https://wa.me/256775502323?text='+encodeURIComponent('Hello Patricia, I have registered for Plan Your 2027 on 9 January. My name is '+(name||'___')+'. I have paid UGX '+t+(c>1?' for '+c+' people':'')+'. Here is my confirmation message.');
   }
   f.addEventListener('input',sync);f.addEventListener('change',sync);sync();
 })();

@@ -265,7 +265,7 @@ closeModal = function (id) {
 document.addEventListener('DOMContentLoaded', function () {
   var THANKS = {
     'mep': ['Thank you. Your application has been received.', 'One more step to secure your place. Pay using the details below, then send us your proof of payment. We confirm your place within 24 hours of receiving it.'],
-    'reunion': ['Thank you. We have received your registration.', 'To confirm your place, please pay by Mobile Money using the details below. If you have already paid, just send Banio your confirmation message.'],
+    'reunion': ['Thank you. We have received your registration.', 'To confirm your place, please pay by Mobile Money using the details below. If you have already paid, just send Patricia your confirmation message.'],
     'girls-rising': ['Thank you. You are on the waiting list.', 'We will contact you as soon as the next intake date is confirmed.'],
     'orders': ['Thank you. Your request has been received.', 'We will confirm availability and payment options within 24 hours.']
   };
